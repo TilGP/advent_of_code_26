@@ -1,0 +1,5 @@
+# Sample custom derive. Three crates because derive macros must live in a
+# `proc-macro = true` crate that can export nothing but macros.
+[workspace]
+members = ["describe", "describe_derive", "app"]
+resolver = "2"

@@ -1,0 +1,7 @@
+[package]
+name = "sandbox"
+version = "0.1.0"
+edition = "2021"
+
+# Makes this package its own workspace root, so it is not part of the AoC workspace.
+[workspace]
