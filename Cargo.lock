@@ -5,199 +5,353 @@ version = 4
 [[package]]
 name = "day01_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day01_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day02_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day02_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day03_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day03_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day04_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day04_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day05_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day05_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day06_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day06_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day07_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day07_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day08_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day08_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day09_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day09_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day10_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day10_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day11_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day11_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day12_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day12_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day13_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day13_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day14_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day14_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day15_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day15_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day16_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day16_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day17_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day17_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day18_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day18_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day19_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day19_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day20_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day20_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day21_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day21_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day22_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day22_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day23_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day23_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day24_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day24_part2"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day25_part1"
 version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
 
 [[package]]
 name = "day25_part2"
+version = "0.1.0"
+dependencies = [
+ "file_reader",
+]
+
+[[package]]
+name = "file_reader"
 version = "0.1.0"
