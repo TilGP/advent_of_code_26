@@ -1,5 +1,7 @@
 use std::{fs::read_to_string, io, path::PathBuf};
 
+// REVIEW: a struct holding only a path is arguably overkill; a free function
+// `read_lines(path, delimiter)` would do the same job with less ceremony.
 pub struct FileReader {
     file_path: PathBuf,
 }
@@ -11,12 +13,10 @@ impl FileReader {
         }
     }
 
-    pub fn read(&self, delimiter: &str) -> Result<Vec<String>, io::Error> {
-        let mut res: Vec<String> = Vec::new();
-        let input = read_to_string(&self.file_path)?;
-        for elem in input.split(delimiter) {
-            res.push(elem.to_string());
-        }
-        Ok(res)
+    pub fn read(&self, delimiter: &str) -> io::Result<Vec<String>> {
+        Ok(read_to_string(&self.file_path)?
+            .split(delimiter)
+            .map(String::from)
+            .collect())
     }
 }
