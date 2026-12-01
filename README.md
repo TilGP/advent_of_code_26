@@ -7,7 +7,10 @@ I'm using Advent of Code as a personal challenge and as a way to learn Rust.
 ## Rules I'm setting for myself
 
 - The solutions are my own. I don't use AI to find or implement solutions.
-- I use AI only for minimal documentation lookups, such as checking std library APIs or syntax. And general boilerplate setup.
+- AI Usage:
+  - documentation lookups
+  - Code-Review after I have solved the quiz successfully
+  - syntax and semantics explanation
 
 ## Layout
 
