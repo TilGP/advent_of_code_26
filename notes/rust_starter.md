@@ -15,7 +15,7 @@ Commands you'll use most:
 | `cargo new name` | Create a new package |
 | `cargo build` | Compile (debug by default) |
 | `cargo build --release` | Optimized build |
-| `cargo run -p day01_part1` | Build and run a workspace member |
+| `cargo run -p day01` | Build and run a workspace member |
 | `cargo test` | Run tests (`#[test]` functions, plus doc tests) |
 | `cargo check` | Type-check only, much faster than build |
 | `cargo clippy` | Linter (very good at teaching idiomatic Rust) |
@@ -28,7 +28,7 @@ Tooling is installed via `rustup`. You'll also want the `rust-analyzer` extensio
 
 - A **crate** is the unit of compilation, roughly a library or executable target. A **package** is a directory with a `Cargo.toml` that contains one or more crates.
 - A **dependency** is another crate from crates.io. You declare it in `Cargo.toml` and Cargo downloads, compiles, and links it. There is no `#include` plus manual linking.
-- In this repo, the root `Cargo.toml` is a **workspace**. Each `day_XX/Y` folder is a separate package/binary crate, all built together.
+- In this repo, the root `Cargo.toml` is a **workspace**. Each `day_XX` folder is a separate package/binary crate, all built together.
 - The standard library (`std`) is itself a crate that is always available.
 
 ## Important differences from C++

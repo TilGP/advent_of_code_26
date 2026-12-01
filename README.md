@@ -14,27 +14,23 @@ I'm using Advent of Code as a personal challenge and as a way to learn Rust.
 
 ## Layout
 
-Each day has two parts, and each part is its own Cargo crate in the workspace:
+Each day is its own Cargo crate in the workspace and contains both parts in a single executable:
 
 ```
 day_XX/
-├── 1/   # part 1
-└── 2/   # part 2
+├── Cargo.toml
+├── README.md     # notes on the puzzle (part 1 and part 2)
+├── input.txt     # my puzzle input
+├── example.txt   # the example from the puzzle description
+└── src/main.rs   # `part_1`, `part_2`, `main` and the example tests
 ```
-
-Each part folder contains:
-
-- `src/main.rs`: the solution
-- `input.txt`: my puzzle input
-- `example.txt`: the example from the puzzle description
-- `README.md`: notes on the puzzle
 
 ## Running
 
-Run a single part from the repository root:
+Run a day (prints both parts) from the repository root:
 
 ```sh
-cargo run -p day01_part1
+cargo run -p day01
 ```
 
-Crates are named `dayXX_partN`.
+Crates are named `dayXX`. Run the example tests with `cargo test -p day01`.

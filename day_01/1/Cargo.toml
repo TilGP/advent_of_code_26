@@ -1,7 +1,0 @@
-[package]
-name = "day01_part1"
-version = "0.1.0"
-edition = "2021"
-
-[dependencies]
-file_reader = { path = "../../libs/file_reader" }

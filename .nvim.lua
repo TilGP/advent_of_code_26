@@ -2,7 +2,7 @@
 -- First time in this repo, run `:trust` to allow it.
 --
 -- Debugs the Rust package that owns the current buffer:
---   open any file inside day_XX/Y/ (or notes/sandbox/), press <F5>, pick
+--   open any file inside day_XX/ (or notes/sandbox/), press <F5>, pick
 --   "Debug current package (codelldb)".
 
 local notify_level = vim.log.levels
