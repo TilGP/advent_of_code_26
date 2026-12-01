@@ -15,6 +15,7 @@ impl FileReader {
 
     pub fn read(&self, delimiter: &str) -> io::Result<Vec<String>> {
         Ok(read_to_string(&self.file_path)?
+            .trim_end() // drop trailing newline(s) so the last element isn't empty/"3\n"
             .split(delimiter)
             .map(String::from)
             .collect())

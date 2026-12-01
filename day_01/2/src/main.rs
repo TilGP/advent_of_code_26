@@ -41,11 +41,17 @@ fn solve(input: &[String]) -> String {
     res.to_string()
 }
 
-fn main() {
-    let input = FileReader::new(INPUT)
+/// Reads the file at `path` and solves it. Shared by `main` and the tests so both
+/// go through exactly the same code path (change the delimiter in one place).
+fn run(path: &str) -> String {
+    let input = FileReader::new(path)
         .read("\n")
-        .expect("could not read input.txt");
-    println!("{}", solve(&input));
+        .unwrap_or_else(|e| panic!("could not read {path}: {e}"));
+    solve(&input)
+}
+
+fn main() {
+    println!("{}", run(INPUT));
 }
 
 #[cfg(test)]
@@ -56,9 +62,6 @@ mod tests {
 
     #[test]
     fn example() {
-        let input = FileReader::new(EXAMPLE)
-            .read("\n")
-            .expect("could not read example.txt");
-        assert_eq!(solve(&input), "193050");
+        assert_eq!(run(EXAMPLE), "193050");
     }
 }
