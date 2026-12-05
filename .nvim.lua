@@ -23,6 +23,21 @@ if not ok_dap then
   return
 end
 
+-- System CodeLLDB (/usr/local/bin -> /opt/codelldb). Mason's copy is earlier on PATH inside Neovim.
+local codelldb_adapter = {
+  type = "server",
+  host = "127.0.0.1",
+  port = "${port}",
+  executable = {
+    command = "/usr/local/bin/codelldb",
+    args = { "--port", "${port}" },
+  },
+}
+dap.adapters.codelldb = codelldb_adapter
+vim.g.rustaceanvim = vim.tbl_deep_extend("force", vim.g.rustaceanvim or {}, {
+  dap = { adapter = codelldb_adapter },
+})
+
 ---Nearest Cargo.toml above the current buffer (or the cwd for unnamed buffers).
 ---@return string|nil
 local function current_manifest()
